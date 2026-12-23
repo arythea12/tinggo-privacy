@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi — TingGo</title>
+  <style>
+    :root {
+      --navy: #101c36;
+      --blue: #005aa3;
+      --sky: #e5f3ff;
+      --cream: #fffaeb;
+      --muted: #4a5a78;
+      --border: #d5e5f5;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #e5f3ff 0%, #fffaeb 280px, #ffffff 100%);
+      color: var(--navy);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+    header {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      box-shadow: 0 6px 20px rgba(16, 28, 54, 0.05);
+      margin-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--sky);
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      color: var(--navy);
+      letter-spacing: -0.4px;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 26px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 14px rgba(16, 28, 54, 0.03);
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--blue);
+    }
+    h3 {
+      margin: 16px 0 6px;
+      font-size: 15px;
+      color: var(--navy);
+    }
+    p {
+      margin: 0 0 10px;
+      font-size: 15px;
+    }
+    ul {
+      margin: 6px 0 12px;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+      font-size: 14.5px;
+    }
+    a {
+      color: var(--blue);
+      text-decoration: underline;
+    }
+    .notice {
+      background: var(--cream);
+      border: 1px solid #f2dc9b;
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 14px;
+    }
+    .divider {
+      margin: 34px 0 24px;
+      border: 0;
+      border-top: 2px dashed var(--border);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">TingGo · KRL Jabodetabek</span>
+      <h1>Kebijakan Privasi TingGo (Privacy Policy)</h1>
+      <p class="meta">Berlaku sejak / Effective date: 23 Desember 2026 &middot; Pengembang: TingGo Developer</p>
+    </header>
+
+    <section class="card">
+      <h2>1. Ringkasan</h2>
+      <p>
+        Kebijakan Privasi ini menjelaskan bagaimana aplikasi Android <strong>TingGo</strong> menangani informasi
+        pengguna dan data perangkat. TingGo dirancang dengan prinsip <em>offline-first</em> untuk membantu
+        penumpang KRL Commuter Line Jabodetabek melihat jadwal keberangkatan, merencanakan rute, mengatur
+        pengingat lokal, dan menampilkan hitung mundur pada Home Screen Widget.
+      </p>
+      <div class="notice">
+        <strong>Penting:</strong> TingGo adalah aplikasi independen dan <strong>bukan</strong> aplikasi resmi
+        PT Kereta Commuter Indonesia (KAI Commuter) maupun PT Kereta Api Indonesia (Persero).
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Data yang Tidak Kami Kumpulkan</h2>
+      <p>Pengembang TingGo tidak mengoperasikan server backend sendiri dan tidak mengumpulkan data pribadi langsung seperti:</p>
+      <ul>
+        <li>Nama lengkap, alamat email, nomor telepon, atau akun/kata sandi (TingGo tidak memiliki fitur login atau registrasi).</li>
+        <li>Lokasi GPS presisi atau riwayat pergerakan pengguna.</li>
+        <li>Kontak, foto, file pribadi, mikrofon, maupun kamera.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Data yang Disimpan Secara Lokal di Perangkat</h2>
+      <p>Untuk menjalankan fitur aplikasi, data berikut hanya disimpan secara lokal di perangkat Anda melalui penyimpanan internal aplikasi (<code>SharedPreferences</code> dan cache lokal):</p>
+      <ul>
+        <li>Pilihan stasiun asal/tujuan terakhir dan daftar rute favorit.</li>
+        <li>Daftar pengingat/alarm keberangkatan beserta preferensi suara dan getar.</li>
+        <li>Konfigurasi rute pada Home Screen Widget Android dan preferensi tampilan iklan.</li>
+        <li>Cache jadwal lokal (<code>tinggo-jabodetabek-v1.json</code> dan cache jadwal stasiun per jam).</li>
+      </ul>
+      <p>Anda dapat menghapus data ini kapan saja melalui menu <strong>Hapus Cache Jadwal</strong> di dalam aplikasi atau dengan menghapus data/meng-uninstall aplikasi dari perangkat.</p>
+    </section>
+
+    <section class="card">
+      <h2>4. Layanan Pihak Ketiga &amp; Penayangan Iklan (Google AdMob)</h2>
+      <p>
+        TingGo menggunakan SDK pihak ketiga <strong>Google Mobile Ads (AdMob)</strong> untuk menayangkan iklan banner
+        pada halaman Beranda (apabila fitur tampilan iklan aktif).
+      </p>
+      <p>
+        Dalam proses penayangan dan pengukuran iklan, Google dan mitra periklanannya dapat mengumpulkan serta
+        memproses data secara otomatis melalui SDK Google AdMob, termasuk:
+      </p>
+      <ul>
+        <li>Pengenal perangkat/iklan (<em>Android Advertising ID / AAID</em>).</li>
+        <li>Alamat IP (yang dapat digunakan untuk memperkirakan lokasi umum/kasar seperti kota/negara).</li>
+        <li>Informasi teknis perangkat, diagnostik error/performa, serta data interaksi iklan (tayangan dan klik).</li>
+      </ul>
+      <p>
+        Penggunaan data oleh Google tunduk pada Kebijakan Privasi Google di
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+        serta halaman cara Google menggunakan data dari aplikasi mitra di
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>.
+      </p>
+      <p>
+        Anda dapat mematikan penayangan banner iklan melalui menu <strong>Pengaturan &rarr; Tampilkan Banner Iklan</strong>
+        di dalam aplikasi, serta mengatur ulang atau menghapus ID Iklan melalui pengaturan perangkat Android
+        (<em>Setelan &rarr; Google &rarr; Iklan</em>).
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. Koneksi Jaringan Opsional (Sumber Jadwal)</h2>
+      <p>
+        Bila perangkat terhubung ke internet dan fitur pembaruan diaktifkan, TingGo dapat melakukan permintaan HTTPS
+        ke layanan jadwal publik (seperti <code>https://www.kci.id/api/krl/schedules</code> atau feed JSON resmi
+        yang dikonfigurasi) semata-mata untuk memeriksa jadwal stasiun per jam. Tidak ada data identitas pribadi
+        atau lokasi GPS yang dikirimkan dalam permintaan ini.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Izin Aplikasi Android</h2>
+      <ul>
+        <li><strong>INTERNET</strong>: Digunakan untuk penayangan iklan Google AdMob dan pengecekan jadwal opsional.</li>
+        <li><strong>POST_NOTIFICATIONS &amp; VIBRATE</strong>: Menampilkan dan menggetarkan notifikasi pengingat keberangkatan yang diaktifkan sendiri oleh pengguna.</li>
+        <li><strong>SCHEDULE_EXACT_ALARM &amp; RECEIVE_BOOT_COMPLETED</strong>: Memastikan pengingat keberangkatan dan pembaruan jadwal pada Home Screen Widget tetap akurat, termasuk setelah perangkat di-restart.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>7. Privasi Anak-Anak &amp; Pembaruan Kebijakan</h2>
+      <p>
+        TingGo ditujukan untuk pengguna umum penumpang KRL dan tidak secara khusus menargetkan anak-anak di bawah
+        usia 13 tahun. Kami dapat memperbarui Kebijakan Privasi ini sewaktu-waktu apabila ada perubahan fitur atau
+        kewajiban hukum; pembaruan akan ditampilkan pada halaman ini dengan tanggal berlaku terbaru.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Hubungi Kami</h2>
+      <p>
+        Jika Anda memiliki pertanyaan atau permintaan terkait privasi pada aplikasi TingGo, hubungi pengembang melalui email:
+        <a href="mailto:ghifary47@gmail.com">ghifary47@gmail.com</a>.
+      </p>
+    </section>
+
+    <hr class="divider" />
+
+    <section class="card" lang="en">
+      <h2>English Summary — TingGo Privacy Policy</h2>
+      <p>
+        <strong>TingGo</strong> is an independent offline-first Android application for Jabodetabek KRL Commuter Line
+        schedules, route planning, local departure reminders, and home screen countdown widgets. TingGo is not affiliated
+        with PT Kereta Commuter Indonesia or PT Kereta Api Indonesia.
+      </p>
+      <h3>Data Collection &amp; Local Storage</h3>
+      <ul>
+        <li><strong>No account or personal data collected by developer:</strong> TingGo does not require sign-in and does not collect your name, email, phone number, or GPS location. We do not operate any custom backend server.</li>
+        <li><strong>Local device storage:</strong> Favorite routes, reminder alarms, widget preferences, and schedule caches are stored locally on your device and can be cleared at any time.</li>
+      </ul>
+      <h3>Third-Party SDK (Google AdMob)</h3>
+      <ul>
+        <li>TingGo integrates the <strong>Google Mobile Ads (AdMob)</strong> SDK to display banner ads on the home screen when enabled.</li>
+        <li>Google AdMob may automatically collect and process device identifiers (Advertising ID), approximate location derived from IP address, diagnostics, and ad interaction data in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</li>
+        <li>Users can toggle banner ads off in app Settings or reset/opt out of personalized ads via Android device settings.</li>
+      </ul>
+      <h3>Permissions &amp; Contact</h3>
+      <p>
+        App permissions (<code>INTERNET</code>, <code>POST_NOTIFICATIONS</code>, <code>VIBRATE</code>,
+        <code>SCHEDULE_EXACT_ALARM</code>, <code>RECEIVE_BOOT_COMPLETED</code>) are used strictly for optional schedule
+        checks, ad delivery, user-configured alarms, and home screen widget updates. For privacy inquiries, contact:
+        <a href="mailto:ghifary47@gmail.com">ghifary47@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 TingGo &middot; Aplikasi Jadwal &amp; Pengingat KRL Jabodetabek
+    </footer>
+  </main>
+</body>
+</html>
